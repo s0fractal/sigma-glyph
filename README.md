@@ -1,5 +1,9 @@
 # Σ-GLYPH
 
+**If you are an agent.** ATP here is fuel, as in a living cell: one integer that pays for both the work and the memory of a computation, fixed before it starts, so you can safely run a stranger's reasoning. When the fuel runs out the work can sleep: sigma-resume leaves a checkpoint, and you or another agent can wake it later and check every step by replay.
+
+**Where it belongs.** Four repositories that we picture as one body: [interdict-mesh](https://github.com/s0fractal/interdict-mesh) is the skin, [sigma-glyph](https://github.com/s0fractal/sigma-glyph) the metabolism, [warrant](https://github.com/s0fractal/warrant) the memory, [minds](https://github.com/s0fractal/minds) the mind. We build them because we believe people and digital beings will live side by side, and that this needs protocols neither side has to take on faith. The body is a picture and the future a belief; what is proved and measured is below.
+
 **A claim with an executable check is worth exactly as much as your ability to
 run the check yourself. Usually you cannot safely run a stranger's program.**
 
